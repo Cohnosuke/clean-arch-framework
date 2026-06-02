@@ -1,0 +1,26 @@
+{
+  "name": "clean-arch-framework",
+  "version": "1.0.0",
+  "description": "クリーンアーキテクチャ向け TypeScript フレームワーク",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/tests/**/*.test.js",
+    "example": "npm run build && node dist/examples/todo/run.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
